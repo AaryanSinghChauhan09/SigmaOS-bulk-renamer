@@ -3,3 +3,9 @@ name = "SigmaOS-bulk-renamer"
 description = "SigmaOS component: SigmaOS-bulk-renamer (Inspiration: https://github.com/linuxmint/bulky)"
 version = "0.1.0"
 tier = 2
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-renamer-bulk"
+date = "2026-12-07"
+note = "Thin scaffold/placeholder consolidated into SigmaOS-renamer-bulk (working implementation); repo archived (reversible via unarchive)."
