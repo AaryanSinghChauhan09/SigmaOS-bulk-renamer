@@ -129,13 +129,6 @@ pub fn plan(dir: &Path, rules: &[Rule], recursive: bool) -> Vec<Rename> {
                 new_name = format!("{num}{new_name}");
             } else if let Some(dot) = new_name.rfind('.') {
                 new_name = format!("{}{num}{}", &new_name[..dot], &new_name[dot..]);
-                // actually insert before ext: stem + num + ext
-                new_name = format!(
-                    "{}{}{}",
-                    &new_name[..new_name.rfind('.').unwrap()],
-                    num,
-                    &new_name[new_name.rfind('.').unwrap()..]
-                );
             } else {
                 new_name = format!("{new_name}{num}");
             }
