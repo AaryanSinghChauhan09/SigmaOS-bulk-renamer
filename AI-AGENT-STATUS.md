@@ -8,16 +8,16 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-bulk-renamer
 - **Description:** SigmaOS component: SigmaOS-bulk-renamer (Inspiration: https://github.com/linuxmint/bulky)
-- **Implementation:** Rust crate — 1 source file(s), ~69 LOC
+- **Implementation:** Rust crate — 2 source file(s), ~337 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: add AI-AGENT-STATUS.md (generated working/connection status + agent rules) (12 minutes ago)
+- **Last commit:** Fix double number insertion (12 hours ago)
 - **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-bulk-renamer.git
-- **Unpushed commits:** 2
+- **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** —
