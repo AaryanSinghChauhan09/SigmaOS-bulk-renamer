@@ -1,6 +1,6 @@
 ---
 name: sigmaos-bulk-renamer-maintenance
-description: Maintain SigmaOS-bulk-renamer (system): SigmaOS component: SigmaOS-bulk-renamer (Inspiration: https://github.com/linuxmint/bulky)
+description: "Maintain SigmaOS-bulk-renamer (system): SigmaOS component: SigmaOS-bulk-renamer (Inspiration: https://github.com/linuxmint/bulky)"
 ---
 
 # SigmaOS-bulk-renamer Maintenance & Parity Skill
