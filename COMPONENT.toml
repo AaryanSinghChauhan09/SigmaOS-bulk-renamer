@@ -1,6 +1,6 @@
 [component]
 name = "SigmaOS-bulk-renamer"
-description = "SigmaOS component: SigmaOS-bulk-renamer (Inspiration: https://github.com/linuxmint/bulky)"
+description = "SigmaOS-bulk-renamer — batch file rename planner"
 version = "0.1.0"
 tier = 2
 
