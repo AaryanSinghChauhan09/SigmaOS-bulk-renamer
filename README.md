@@ -5,6 +5,12 @@
 - **Implementation:** Rust crate — 2 source file(s), ~337 non-empty LOC
 - **Tests:** `tests/` present
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-renamer-bulk`
+
+Thin scaffold/placeholder consolidated into SigmaOS-renamer-bulk (working implementation); repo archived (reversible via unarchive).
+
 ## Build & Test
 
 ```sh
