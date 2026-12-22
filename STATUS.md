@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS component: SigmaOS-bulk-renamer (Inspiration: https://github.com/linuxmint/bulky)
+- **Description:** SigmaOS-bulk-renamer — batch file rename planner
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-bulk-renamer` · Version `0.1.0` · Kind `bulk_renamer` · Category `Utilities`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
