@@ -3,7 +3,7 @@ name = "sigmaos_bulk_renamer"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS bulk-renamer component"
+description = "SigmaOS-bulk-renamer — batch file rename planner"
 
 [lib]
 name = "sigmaos_bulk_renamer"
