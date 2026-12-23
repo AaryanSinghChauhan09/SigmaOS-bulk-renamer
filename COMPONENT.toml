@@ -1,6 +1,7 @@
 [component]
 name = "SigmaOS-bulk-renamer"
 description = "SigmaOS-bulk-renamer — batch file rename planner"
+license = "GPL-3.0-or-later"
 version = "0.1.0"
 tier = 2
 
