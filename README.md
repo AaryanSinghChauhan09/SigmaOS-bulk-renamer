@@ -1,6 +1,6 @@
 # SigmaOS-bulk-renamer
 
-- **Description:** SigmaOS-bulk-renamer — batch file rename planner
+- **Description:** Batch file rename planner
 - **Language:** Rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 2 source file(s), ~337 non-empty LOC
 - **Tests:** `tests/` present

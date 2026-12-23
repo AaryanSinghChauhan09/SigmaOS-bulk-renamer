@@ -1,10 +1,10 @@
 # SigmaOS-bulk-renamer
 
-SigmaOS-bulk-renamer — batch file rename planner.
+Batch file rename planner.
 
 ## Overview
 
-`SigmaOS-bulk-renamer` — SigmaOS-bulk-renamer — batch file rename planner. It follows the fleet-wide
+`SigmaOS-bulk-renamer` — Batch file rename planner. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
