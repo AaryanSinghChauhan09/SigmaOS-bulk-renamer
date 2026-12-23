@@ -3,6 +3,7 @@ name = "sigmaos_bulk_renamer"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-bulk-renamer"
 description = "Batch file rename planner"
 
 [lib]
